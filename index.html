@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>محمد علم الدولة | مهندس شبكات</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--brand:#2563eb;--brand2:#4f46e5;--ink:#0f172a;--muted:#64748b;--line:#e2e8f0;--soft:#f8fafc}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:'Cairo',sans-serif;color:var(--ink);background:#fff}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.65rem 1.25rem;border-radius:.75rem;font-weight:700;font-size:.95rem;transition:.2s;cursor:pointer}
+.btn-primary{background:var(--brand);color:#fff}.btn-primary:hover{background:#1d4ed8}
+.btn-ghost{border:1px solid var(--line);background:#fff}.btn-ghost:hover{border-color:var(--brand);color:var(--brand)}
+.card{background:#fff;border:1px solid var(--line);border-radius:1rem}
+.sec-title{font-size:1.75rem;font-weight:800;text-align:center}
+.sec-sub{color:var(--muted);text-align:center;margin-top:.25rem;margin-bottom:2.5rem}
+.tl{border-right:2px solid var(--line);padding-right:1.75rem;position:relative}
+.tl-dot{position:absolute;right:-.5rem;top:.4rem;width:.85rem;height:.85rem;border-radius:50%;background:var(--brand2);box-shadow:0 0 0 4px #e0e7ff}
+.bar{height:.5rem;border-radius:9999px;background:#dbeafe;overflow:hidden}
+.bar>i{display:block;height:100%;width:0;border-radius:9999px;background:linear-gradient(270deg,var(--brand),var(--brand2));transition:width 1.2s ease}
+.chip{border:1px solid var(--line);background:#fff;border-radius:.5rem;padding:.35rem .8rem;font-size:.85rem;font-weight:600}
+.nav a{color:#334155;font-weight:600;font-size:.9rem}.nav a:hover{color:var(--brand)}
+.thumb{height:7rem;border-radius:.75rem;background:linear-gradient(135deg,#dbeafe,#e0e7ff);display:grid;place-items:center;font-size:2.2rem}
+input,textarea{outline:none}input:focus,textarea:focus{box-shadow:0 0 0 3px #93c5fd}
+a:focus-visible,button:focus-visible{outline:3px solid #93c5fd;outline-offset:2px}
+@media print{header,#contact,footer,.no-print{display:none!important}.card{break-inside:avoid}.bar>i{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bar>i{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="sticky top-0 z-30 bg-white/90 backdrop-blur border-b border-slate-200">
+  <div class="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between gap-4">
+    <a href="#home" class="flex items-center gap-2 shrink-0">
+      <span class="w-9 h-9 rounded-lg bg-blue-600 text-white grid place-items-center font-extrabold">م.ع</span>
+      <span class="font-extrabold hidden sm:inline">محمد علم الدولة</span>
+    </a>
+    <nav class="nav flex gap-4 overflow-x-auto whitespace-nowrap flex-1 justify-center">
+      <a href="#home">الرئيسية</a><a href="#experience">الخبرات</a><a href="#skills">المهارات</a><a href="#education">الشهادات</a><a href="#projects">المشاريع</a><a href="#contact">اتصل بي</a>
+    </nav>
+    <button class="btn btn-primary no-print shrink-0 !py-2" onclick="window.print()">تحميل CV</button>
+  </div>
+</header>
+
+<main>
+<!-- Profile -->
+<section id="home" class="bg-slate-50">
+  <div class="max-w-5xl mx-auto px-4 py-14 grid md:grid-cols-[auto,1fr] gap-10 items-center">
+    <div class="mx-auto w-52 h-52 md:w-64 md:h-64 rounded-full p-2 border-2 border-blue-200 relative">
+      <div class="w-full h-full rounded-full overflow-hidden bg-blue-100 grid place-items-center text-5xl font-extrabold text-blue-600">
+        <img src="logo.png" alt="صورة محمد علم الدولة" class="w-full h-full object-cover" onerror="this.remove();this.parentNode.textContent='م.ع'">
+      </div>
+    </div>
+    <div class="text-center md:text-right">
+      <span class="inline-flex items-center gap-2 text-sm font-semibold text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full"><i class="w-2 h-2 rounded-full bg-emerald-500"></i>متاح للفرص الوظيفية</span>
+      <h1 class="text-4xl md:text-5xl font-extrabold mt-3">محمد علم الدولة</h1>
+      <p class="text-xl text-slate-600 mt-1">مهندس شبكات</p>
+      <p class="text-slate-600 mt-4 leading-8 max-w-xl mx-auto md:mx-0">مهندس شبكات يعمل مسؤولًا لأمن الشبكات بخبرة ثلاث سنوات، وجمع بين وظيفتين في وقت واحد: مراجع هندسي ومسؤول أمن الشبكة. يتحمل ضغوط العمل ويعمل ضمن فريق.</p>
+      <div class="flex flex-wrap gap-3 mt-6 justify-center md:justify-start no-print">
+        <a href="#contact" class="btn btn-primary">تواصل معي</a>
+        <a href="#projects" class="btn btn-ghost">عرض المشاريع</a>
+      </div>
+    </div>
+  </div>
+  <div class="max-w-5xl mx-auto px-4 pb-12">
+    <div class="card grid grid-cols-3 text-center py-6 divide-x divide-x-reverse divide-slate-200">
+      <div><b class="text-3xl text-blue-600">+3</b><p class="text-sm text-slate-500">سنوات خبرة</p></div>
+      <div><b class="text-3xl text-blue-600">2</b><p class="text-sm text-slate-500">وظيفتان بالتوازي</p></div>
+      <div><b class="text-3xl text-blue-600">2</b><p class="text-sm text-slate-500">شهادات معتمدة</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Experience -->
+<section id="experience" class="max-w-3xl mx-auto px-4 py-16">
+  <h2 class="sec-title">الخبرات العملية</h2><p class="sec-sub">المسيرة المهنية</p>
+  <div class="space-y-8">
+    <div class="tl"><span class="tl-dot"></span>
+      <div class="flex flex-wrap items-center justify-between gap-2"><h3 class="text-lg font-bold">مسؤول أمن الشبكة</h3><span class="text-xs font-bold text-indigo-700 bg-indigo-50 px-3 py-1 rounded-full">3 سنوات</span></div>
+      <p class="text-slate-600 mt-2 leading-8">حماية البنية التحتية للشبكة ومراقبتها، والحفاظ على أمن البيانات والأنظمة.</p>
+    </div>
+    <div class="tl"><span class="tl-dot"></span>
+      <div class="flex flex-wrap items-center justify-between gap-2"><h3 class="text-lg font-bold">مراجع هندسي</h3><span class="text-xs font-bold text-indigo-700 bg-indigo-50 px-3 py-1 rounded-full">بالتزامن مع الوظيفة الأولى</span></div>
+      <p class="text-slate-600 mt-2 leading-8">مراجعة الأعمال الهندسية والتأكد من مطابقتها للمعايير المطلوبة.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Skills -->
+<section id="skills" class="bg-slate-50">
+  <div class="max-w-3xl mx-auto px-4 py-16">
+    <h2 class="sec-title">المهارات والخبرات</h2><p class="sec-sub">ما أتقنه في عملي</p>
+    <div class="space-y-5" id="bars">
+      <div><div class="flex justify-between font-semibold mb-1"><span>أمن الشبكات</span><span>90%</span></div><div class="bar"><i data-w="90"></i></div></div>
+      <div><div class="flex justify-between font-semibold mb-1"><span>إدارة الشبكات</span><span>85%</span></div><div class="bar"><i data-w="85"></i></div></div>
+      <div><div class="flex justify-between font-semibold mb-1"><span>تحمل ضغوط العمل</span><span>95%</span></div><div class="bar"><i data-w="95"></i></div></div>
+      <div><div class="flex justify-between font-semibold mb-1"><span>العمل ضمن فريق</span><span>92%</span></div><div class="bar"><i data-w="92"></i></div></div>
+    </div>
+    <div class="flex flex-wrap gap-2 justify-center mt-8">
+      <span class="chip">CCNA</span><span class="chip">ICDL</span><span class="chip">Network Security</span><span class="chip">Routing &amp; Switching</span><span class="chip">Firewalls</span>
+    </div>
+  </div>
+</section>
+
+<!-- Education -->
+<section id="education" class="max-w-3xl mx-auto px-4 py-16">
+  <h2 class="sec-title">الشهادات</h2><p class="sec-sub">الاعتمادات المهنية</p>
+  <div class="grid sm:grid-cols-2 gap-5">
+    <div class="card p-6"><h3 class="font-bold text-lg">CCNA</h3><p class="text-slate-500 text-sm mt-1">Cisco Certified Network Associate</p></div>
+    <div class="card p-6"><h3 class="font-bold text-lg">ICDL</h3><p class="text-slate-500 text-sm mt-1">الرخصة الدولية لقيادة الحاسوب</p></div>
+  </div>
+</section>
+
+<!-- Projects (edit titles/descriptions) -->
+<section id="projects" class="bg-slate-50">
+  <div class="max-w-4xl mx-auto px-4 py-16">
+    <h2 class="sec-title">أبرز المشاريع</h2><p class="sec-sub">عدّل العناوين والأوصاف لتناسب مشاريعك</p>
+    <div class="space-y-5">
+      <article class="card p-5 grid sm:grid-cols-[12rem,1fr] gap-5 items-center"><div class="thumb">🛡️</div><div><h3 class="font-bold text-lg">تأمين شبكة المؤسسة</h3><div class="flex gap-2 my-2"><span class="chip">Firewall</span><span class="chip">VPN</span></div><p class="text-slate-600 leading-7">وصف مختصر للمشروع ودورك فيه والنتيجة التي تحققت.</p></div></article>
+      <article class="card p-5 grid sm:grid-cols-[12rem,1fr] gap-5 items-center"><div class="thumb">🌐</div><div><h3 class="font-bold text-lg">تصميم وتشغيل شبكة داخلية</h3><div class="flex gap-2 my-2"><span class="chip">Cisco</span><span class="chip">VLAN</span></div><p class="text-slate-600 leading-7">وصف مختصر للمشروع ودورك فيه والنتيجة التي تحققت.</p></div></article>
+      <article class="card p-5 grid sm:grid-cols-[12rem,1fr] gap-5 items-center"><div class="thumb">📋</div><div><h3 class="font-bold text-lg">مراجعة هندسية للأنظمة</h3><div class="flex gap-2 my-2"><span class="chip">مراجعة</span><span class="chip">معايير</span></div><p class="text-slate-600 leading-7">وصف مختصر للمشروع ودورك فيه والنتيجة التي تحققت.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="max-w-4xl mx-auto px-4 py-16">
+  <div class="rounded-3xl bg-slate-900 text-white p-8 md:p-10">
+    <h2 class="text-2xl font-extrabold text-center">هل لديك مشروع أو فرصة عمل؟</h2>
+    <p class="text-slate-300 text-center mt-2 mb-6">اكتب رسالتك وسيصلني الرد على بريدك.</p>
+    <form id="f" class="grid gap-3">
+      <input id="n" required placeholder="الاسم" class="rounded-xl px-4 py-3 text-slate-900">
+      <textarea id="m" required rows="3" placeholder="اكتب رسالتك" class="rounded-xl px-4 py-3 text-slate-900"></textarea>
+      <button class="btn btn-primary justify-center" type="submit">إرسال الرسالة</button>
+    </form>
+    <div class="flex flex-wrap justify-center gap-x-8 gap-y-2 mt-6 text-slate-300 text-sm" dir="ltr">
+      <a href="tel:0123456789" class="hover:text-white">٠١٢٣٤٥٦٧٨٩</a>
+      <a href="mailto:mohammedalamaldwola@gmail.com" class="hover:text-white">mohammedalamaldwola@gmail.com</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="border-t border-slate-200">
+  <div class="max-w-5xl mx-auto px-4 py-8 flex flex-wrap items-center justify-between gap-4 text-sm text-slate-500">
+    <span>© 2026 محمد علم الدولة. جميع الحقوق محفوظة</span>
+    <nav class="nav flex gap-4"><a href="#home">الرئيسية</a><a href="#experience">الخبرات</a><a href="#skills">المهارات</a><a href="#projects">المشاريع</a></nav>
+  </div>
+</footer>
+
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.querySelectorAll('i[data-w]').forEach(b=>b.style.width=b.dataset.w+'%');io.unobserve(x.target)}}),{threshold:.3});
+io.observe(document.getElementById('bars'));
+window.addEventListener('beforeprint',()=>document.querySelectorAll('i[data-w]').forEach(b=>b.style.width=b.dataset.w+'%'));
+document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();
+const n=document.getElementById('n').value,m=document.getElementById('m').value;
+location.href='mailto:mohammedalamaldwola@gmail.com?subject='+encodeURIComponent('رسالة من '+n)+'&body='+encodeURIComponent(m);});
+</script>
+</body>
+</html>
